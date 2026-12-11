@@ -1,6 +1,18 @@
 [
   {
     "id": 1,
+    "title": "어바웃 타임",
+    "originalTitle": "About Time",
+    "releaseYear": 2013,
+    "director": "리처드 커티스",
+    "genre": "로맨스, 코미디, 판타지",
+    "runtime": 123,
+    "country": "영국",
+    "overview": "시간을 되돌릴 수 있는 능력을 가진 팀은 사랑하는 사람을 만나고 더 나은 삶을 만들기 위해 자신의 능력을 사용한다. 하지만 반복되는 시간 속에서 평범한 일상의 소중함과 진정한 행복의 의미를 깨닫게 된다.",
+    "posterUrl": "https://raw.githubusercontent.com/llilyy04/FILMLOG/main/images/about_time.jpg"
+  },
+  {
+    "id": 2,
     "title": "악마는 프라다를 입는다",
     "originalTitle": "The Devil Wears Prada",
     "releaseYear": 2006,
@@ -12,7 +24,7 @@
     "posterUrl": "https://raw.githubusercontent.com/llilyy04/FILMLOG/main/images/the_devil_wears_prada.jpg"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "미녀와 야수",
     "originalTitle": "Beauty and the Beast",
     "releaseYear": 2017,
@@ -24,7 +36,7 @@
     "posterUrl": "https://raw.githubusercontent.com/llilyy04/FILMLOG/main/images/beauty_and_the_beast.jpg"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "해리 포터와 마법사의 돌",
     "originalTitle": "Harry Potter and the Sorcerer's Stone",
     "releaseYear": 2001,
@@ -34,17 +46,5 @@
     "country": "미국, 영국",
     "overview": "평범한 소년으로 살아가던 해리 포터는 자신의 열한 번째 생일에 마법사라는 사실을 알게 된다. 호그와트 마법학교에 입학한 해리는 새로운 친구들을 만나고, 마법 세계에 숨겨진 비밀을 발견하게 된다.",
     "posterUrl": "https://raw.githubusercontent.com/llilyy04/FILMLOG/main/images/harry_potter.jpg"
-  },
-  {
-    "id": 4,
-    "title": "어바웃 타임",
-    "originalTitle": "About Time",
-    "releaseYear": 2013,
-    "director": "리처드 커티스",
-    "genre": "로맨스, 코미디, 판타지",
-    "runtime": 123,
-    "country": "영국",
-    "overview": "시간을 되돌릴 수 있는 능력을 가진 팀은 사랑하는 사람을 만나고 더 나은 삶을 만들기 위해 자신의 능력을 사용한다. 하지만 반복되는 시간 속에서 평범한 일상의 소중함과 진정한 행복의 의미를 깨닫게 된다.",
-    "posterUrl": "https://raw.githubusercontent.com/llilyy04/FILMLOG/main/images/about_time.jpg"
   }
 ]
